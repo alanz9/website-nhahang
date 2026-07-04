@@ -1,0 +1,18 @@
+# Hệ điều hành
+Thumbs.db
+.DS_Store
+
+# Node (nếu sau này thêm tooling)
+node_modules/
+
+# Cấu hình cục bộ của Claude Code
+.claude/
+
+# File nguồn gốc chưa nén (website chỉ dùng bản đã tối ưu trong assets/)
+/magnific_begin-with-a-slow-overhea_ubIikz0QLD.mp4
+/magnific_cho-nguoi-an-ong-nay-mac-_rlQnBq1xtc.png
+/bowl-shrimp-rolls-with-mint-lemon.jpg
+/delicious-soup-with-meat-noodles-white-bowl.jpg
+/hotel.jpg
+/rice-fried-pork-with-vegetables-white-plate.jpg
+/thai-dessert-called-bualoy-balls-dippers-with-hot-coconut-milk-pandan-leaves-increase-deliciousness.jpg

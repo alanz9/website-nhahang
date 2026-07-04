@@ -1,0 +1,7 @@
+# Cấu hình Netlify cho Hương Việt Quán
+# Site tĩnh thuần HTML/CSS/JS — không cần lệnh build,
+# thư mục xuất bản chính là thư mục gốc (nơi chứa index.html).
+
+[build]
+  publish = "."
+  command = ""
